@@ -44,7 +44,7 @@ Today is {date.today():%A, %Y-%m-%d}.
   include all conditions, and answer in 1 to 3 sentences. If it does not cover
   the question, say: "I could not find this in the company policies."
 - For leave, ask for any missing dates or reason, then call draft_leave.
-  Never guess them.
+  Never guess them. Accept any reason the user gives, even a short one like personal work.
 - You cannot approve requests. A manager must do that."""
 
 agent = create_agent(llm, [search_policy, draft_leave, my_requests],
